@@ -23,12 +23,13 @@ An end-to-end data science project analyzing historical IPL match data to uncove
 ## 🚀 How to Run
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/ipl-data-analysis-ml.git
+git clone https://github.com/LavanyaBani/ipl-data-analysis-ml.git
 cd ipl-data-analysis-ml
-
+```
 ### 2. Install Dependencies
 ```bash
 pip install -r requirements.txt
+```
 
 ###3. Run the Jupyter Notebooks
 Open the notebooks in the notebooks/ folder sequentially to view the data pipeline, EDA, and ML modeling.
@@ -40,17 +41,19 @@ Open the notebooks in the notebooks/ folder sequentially to view the data pipeli
 Run the standalone Tkinter application to interact with the data:
 ```bash
 python src/app.py
-
+```
 📂 Repository Structure
+```
 ipl-data-analysis-ml/
 ├── data/
 │   ├── raw/                 # Original Kaggle datasets
 │   └── processed/           # Cleaned and feature-engineered CSV
 ├── notebooks/               # Jupyter notebooks for pipeline, EDA, and ML
-── src/
+|── src/
 │   └── app.py               # Tkinter GUI Application
 ├── requirements.txt         # Python dependencies
 └── README.md                # Project documentation
+```
 Author
 [Lavanya Bani]
 [Linkedin](https://www.linkedin.com/in/lavanya-bani/) | [Github](https://github.com/LavanyaBani) | [Email: lavanyabani@gmail.com]

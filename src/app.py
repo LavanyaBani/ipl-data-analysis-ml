@@ -296,7 +296,7 @@ lbl_result = tk.Label(root, text="Select teams, venue, and toss winner,\nthen cl
                       anchor="nw")
 lbl_result.pack(pady=10, padx=20, fill="both", expand=True)
 
-lbl_footer = ttk.Label(root, text="Built with Python, Pandas, Scikit-Learn & Tkinter | Amazon ML School Project",
+lbl_footer = ttk.Label(root, text="Built with Python, Pandas, Scikit-Learn & Tkinter ",
                        font=("Arial", 9), foreground="#95a5a6")
 lbl_footer.pack(side="bottom", pady=10)
 
